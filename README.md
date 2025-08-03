@@ -114,7 +114,4 @@ https://ipfs.io/ipfs/<your_file_hash>
 
 ## **📌 Tips**
 - Keep the **IPFS daemon running** to host your files.  
-- Use **pinning services** if you want your files to stay on the network permanently.  
-- Screenshots should be placed in the `images/` folder for the README to display them properly.
-
 ---
